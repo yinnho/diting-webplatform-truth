@@ -1,0 +1,149 @@
+{
+  "schema": "diting-webplatform-truth-manifest-v1",
+  "created_at": "2026-11-27T14:13:17Z",
+  "source_repo": "https://github.com/yinnho/diting",
+  "source_commit": "b554a87b433225b2a8b56f9a12c5a405891e3e78",
+  "persona": "chrome145-mac",
+  "files": [
+    {
+      "name": "fonts-armed-truth-145.json",
+      "artifact": "fonts/145/fonts-armed-truth-145.json.zst",
+      "raw_size": 3736220,
+      "raw_sha256": "00052eb74bb4e0e8c3173dde3a7095d0ced6aa8db396b4de9ab752d25d96c29f",
+      "compressed_size": 115949,
+      "compressed_sha256": "fb4732e5a2377540d8272aad80e8f28bc1c4b67713a179cad94c0ac8475b978a",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-cfkill-truth-145.json",
+      "artifact": "fonts/145/fonts-cfkill-truth-145.json.zst",
+      "raw_size": 502818,
+      "raw_sha256": "6993f27d003d63eb7042e823f2156463cf1428ff151b403204b8d947d5370f02",
+      "compressed_size": 26291,
+      "compressed_sha256": "9fdbf2c73c08bb8bafad780cbbaef512802d01e90b7fbff13e138ef891b0ad12",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-colon-truth-145.json",
+      "artifact": "fonts/145/fonts-colon-truth-145.json.zst",
+      "raw_size": 1197732,
+      "raw_sha256": "d745759ec51e18618ca69bdd3b288e5b44c63e04d6dfc9ecad35c3784c18dbad",
+      "compressed_size": 48718,
+      "compressed_sha256": "3af7f7afeff0e339388bfc30b2f265e6c1e433f91116eef78e64b242a58b284d",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-faces-truth-145.json",
+      "artifact": "fonts/145/fonts-faces-truth-145.json.zst",
+      "raw_size": 104752344,
+      "raw_sha256": "5b5c610a6775c3bc74440d1840c8f1ba57a29674fdbd74112101eed409df99d6",
+      "compressed_size": 4800534,
+      "compressed_sha256": "87325cc9ea9e43c91de59553eb4840eda03e560ddfb46218789b6d5986ff90cd",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-fmfill-truth-145.json",
+      "artifact": "fonts/145/fonts-fmfill-truth-145.json.zst",
+      "raw_size": 1219733,
+      "raw_sha256": "c5cfdfbba747123f6a1115f5e677d5e31150966bccf0295c5fcd76b487889423",
+      "compressed_size": 140074,
+      "compressed_sha256": "9cdc11ba8b055a69449717b8b992809be14b76e438b308a539087872a0449d1f",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-k16band-truth-145.json",
+      "artifact": "fonts/145/fonts-k16band-truth-145.json.zst",
+      "raw_size": 4198832,
+      "raw_sha256": "66f63d24344dcb0bb7e73182f79d48d8c5a54e46c781c7d28ff1c0623c284948",
+      "compressed_size": 205301,
+      "compressed_sha256": "b29543ebac8192a90b3ecdbe1a432f0aaba236e2b9b8a7203827e409beccc689",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-kern-truth-145.json",
+      "artifact": "fonts/145/fonts-kern-truth-145.json.zst",
+      "raw_size": 2926500,
+      "raw_sha256": "f6feaae585afbbbc615a674730faf4c05c55bd4af9d9e334c03296634eea8024",
+      "compressed_size": 183635,
+      "compressed_sha256": "4203fd9855b7f5447bda71cf6d9a822b2ac836f0d886c9eec1eb7d139002e321",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-kernfill-truth-145.json",
+      "artifact": "fonts/145/fonts-kernfill-truth-145.json.zst",
+      "raw_size": 1238,
+      "raw_sha256": "4908a34edb98eeccea5c9e7eeee3caa3e1110c5db05c2a15cf83ed2b5b42bf23",
+      "compressed_size": 731,
+      "compressed_sha256": "a43232b8c1dbaa4087bf257f61042168a3892796ca14fbf072031f24da3b0f68",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-khalfband-truth-145.json",
+      "artifact": "fonts/145/fonts-khalfband-truth-145.json.zst",
+      "raw_size": 129949,
+      "raw_sha256": "d6f6e8848a0aa16d03884fbf2d06a3b1037d996232a6bf3d21cba9a673060328",
+      "compressed_size": 13993,
+      "compressed_sha256": "12f2543aa989fadee48ca276bf100648615fbf304ed770e2dd04b9556dad81ba",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-lightkern-truth-145.json",
+      "artifact": "fonts/145/fonts-lightkern-truth-145.json.zst",
+      "raw_size": 939808,
+      "raw_sha256": "52f32d6c24c518952c37c6f7f6733ab24306592913385825dbbe7f2a201af74f",
+      "compressed_size": 57024,
+      "compressed_sha256": "561c1a44a76c55f3b7e173c5c44ec2ff4049853af8e607e07db90c74eff14557",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-metrics-truth-145.json",
+      "artifact": "fonts/145/fonts-metrics-truth-145.json.zst",
+      "raw_size": 207148,
+      "raw_sha256": "0ed91f358a8a61bce3e5e0abdfcd9f8ee6a2acd7c97953ef8d1f894075a5aae2",
+      "compressed_size": 39593,
+      "compressed_sha256": "48fead623f3e3263d3a1a20b1f1b191c6443b75a3189a039fab6400f99362e38",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-scqfill-truth-145.json",
+      "artifact": "fonts/145/fonts-scqfill-truth-145.json.zst",
+      "raw_size": 2739,
+      "raw_sha256": "45d60cef202c7b5ad07991abd06142acb99509843f1816ca67c5ff487b03806f",
+      "compressed_size": 1099,
+      "compressed_sha256": "f30126b6ac542b6bf798c0afcdf2702bfda366e9b64d93f89ef6bd0c2e03f98b",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-trispot-truth-145.json",
+      "artifact": "fonts/145/fonts-trispot-truth-145.json.zst",
+      "raw_size": 13734605,
+      "raw_sha256": "4c7cf2461b37c1447d9b76765a42e6237f4629e806521d3b473d975380cae486",
+      "compressed_size": 182227,
+      "compressed_sha256": "4f567829c653360714228b4d9c3afbef13ccf220a2d61b0a168defbdcd3a20c9",
+      "codec": "zstd",
+      "zstd_level": 19
+    },
+    {
+      "name": "fonts-truth-145.json",
+      "artifact": "fonts/145/fonts-truth-145.json.zst",
+      "raw_size": 5208,
+      "raw_sha256": "b818e9922e1772d504b490ae7979db6409c13c31b0d72fe280a9306a01db4826",
+      "compressed_size": 1251,
+      "compressed_sha256": "d035cdbe39cd67c1cf95fb2e692af7b4069fc39b2daf412f92753049567fbf25",
+      "codec": "zstd",
+      "zstd_level": 19
+    }
+  ]
+}
